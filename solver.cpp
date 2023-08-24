@@ -3,15 +3,7 @@
 #include <stdlib.h>
 #include "solver.h"
 
-/*
-enum NumOfSolutions
-{
-    INFINIT_ROOTS = -1,
-    NO_ROOTS = 0,
-    ONE_ROOT = 1,
-    TWO_ROOTS = 2
-};
-*/
+const double EPS = 1e-8;
 
 bool is_equal (double a, double b)
 {
